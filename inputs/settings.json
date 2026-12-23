@@ -1,0 +1,33 @@
+{
+  "settings": {
+    "budget": 100,
+    "repeats": 3,
+    "eval": 5000000,
+    "pilot-train": 20000,
+    "pilot-eval": 50000,
+    "eta": 0.1,
+    "beta-pilot": 0.05,
+    "beta-sampling": 0.05
+  },
+  "groups": 5,
+  "divisors": {
+    "EEC": 4,
+    "FB": 4,
+    "EE": 16,
+    "EP": 8,
+    "TW": 4,
+    "SF": 8,
+    "YT": 8,
+    "PK": 4
+  },
+  "linear_greedy_pair": [
+    "EEC",
+    "FB"
+  ],
+  "main_pilot_overrides": {
+    "EEC_1": {
+      "training_rng": "1007",
+      "evaluation_rng": "15111065706821043501"
+    }
+  }
+}

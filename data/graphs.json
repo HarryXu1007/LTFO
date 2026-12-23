@@ -1,0 +1,98 @@
+{
+  "EEC": {
+    "nodes": 1005,
+    "edges": 24929,
+    "bytes": 686079,
+    "sha256": "ec02ef061d04a3fbe020d3f63f8a48d75e61a7d98107a004ba619fc6959f8dfa",
+    "parts": 1,
+    "source_page": "https://snap.stanford.edu/data/email-Eu-core.html",
+    "download_url": "https://snap.stanford.edu/data/email-Eu-core.txt.gz",
+    "raw_sha256": "4b47acdb80197b085fe63c819c357ae488131ee904ed93d1b219a68b0f9e245f",
+    "dataset": "email-Eu-core",
+    "raw_bytes": 79754
+  },
+  "FB": {
+    "nodes": 4039,
+    "edges": 176468,
+    "bytes": 5322155,
+    "sha256": "c207c25c978fd728e4e2a370d0e252ec34a22cd6e6938374d87f6b886290df78",
+    "parts": 1,
+    "source_page": "https://snap.stanford.edu/data/ego-Facebook.html",
+    "download_url": "https://snap.stanford.edu/data/facebook_combined.txt.gz",
+    "raw_sha256": "125e84db872eeba443d270c70315c256b0af43a502fcfe51f50621166ad035d7",
+    "dataset": "ego-Facebook",
+    "raw_bytes": 218576
+  },
+  "EE": {
+    "nodes": 265214,
+    "edges": 418956,
+    "bytes": 12247135,
+    "sha256": "d7f214358054df7df16ddb3c4d3cd9bf2fb01324aa1a354f44c22589a32d4c71",
+    "parts": 1,
+    "source_page": "https://snap.stanford.edu/data/email-EuAll.html",
+    "download_url": "https://snap.stanford.edu/data/email-EuAll.txt.gz",
+    "raw_sha256": "c256f8be57084fe7b2dbe96f99d4d79e56c19228773526058abc99a6fa86e9d9",
+    "dataset": "email-EuAll",
+    "raw_bytes": 1581753
+  },
+  "EP": {
+    "nodes": 75879,
+    "edges": 508837,
+    "bytes": 12731674,
+    "sha256": "78908f7429560c8a312e1021663aa510e8ce6375a0d6507b304439961b38a6cb",
+    "parts": 1,
+    "source_page": "https://snap.stanford.edu/data/soc-Epinions1.html",
+    "download_url": "https://snap.stanford.edu/data/soc-Epinions1.txt.gz",
+    "raw_sha256": "69a2dab71fa5e3a0715487599fc16ca17ddc847379325a6c765bbad6e3e36938",
+    "dataset": "soc-Epinions1",
+    "raw_bytes": 1630437
+  },
+  "TW": {
+    "nodes": 81306,
+    "edges": 1768135,
+    "bytes": 55578714,
+    "sha256": "28f458cb32e368619fcbda176d6a71d8d212218f7713ee4a810193abc34e701e",
+    "parts": 0,
+    "source_page": "https://snap.stanford.edu/data/ego-Twitter.html",
+    "download_url": "https://snap.stanford.edu/data/twitter_combined.txt.gz",
+    "raw_sha256": "d9f99b0e6a53b9204b8c215f41b3c10fb99a1e1e783858c012b06d0d3d4bd129",
+    "dataset": "ego-Twitter",
+    "raw_bytes": 10621918
+  },
+  "SF": {
+    "nodes": 281903,
+    "edges": 2312497,
+    "bytes": 72207958,
+    "sha256": "811c245fa944b77990b2d4353678d8413905a11545b3af21b03fa4a7bca205f6",
+    "parts": 0,
+    "source_page": "https://snap.stanford.edu/data/web-Stanford.html",
+    "download_url": "https://snap.stanford.edu/data/web-Stanford.txt.gz",
+    "raw_sha256": "49bfc0e366c3028dbd84e8557b09287cbd61051bde29d160c277688c727cb679",
+    "dataset": "web-Stanford",
+    "raw_bytes": 8908378
+  },
+  "YT": {
+    "nodes": 1134890,
+    "edges": 5975248,
+    "bytes": 177857564,
+    "sha256": "39d004f3edcc74ad56a88bb1cc736036d1acc5595bfe4a1ee7d30de79ec3d200",
+    "parts": 0,
+    "source_page": "https://snap.stanford.edu/data/com-Youtube.html",
+    "download_url": "https://snap.stanford.edu/data/bigdata/communities/com-youtube.ungraph.txt.gz",
+    "raw_sha256": "dff1b97ba7d2fa9c59884b67dcd2275e717ff9501f86ed82ce6582ed4971f3e0",
+    "dataset": "com-Youtube",
+    "raw_bytes": 10590328
+  },
+  "PK": {
+    "nodes": 1632803,
+    "edges": 30622564,
+    "bytes": 1061462768,
+    "sha256": "ac6575aadcc21ec425d83c9047d65e59c9981f4e9a31d044fc58af72d93dbdfc",
+    "parts": 0,
+    "source_page": "https://snap.stanford.edu/data/soc-Pokec.html",
+    "download_url": "https://snap.stanford.edu/data/soc-pokec-relationships.txt.gz",
+    "raw_sha256": "1a23e0ec8a4e497752125f6b3f01696fea7fcdb696fa61d1e822faf4d0d69b14",
+    "dataset": "soc-Pokec",
+    "raw_bytes": 132454730
+  }
+}
