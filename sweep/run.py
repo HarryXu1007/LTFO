@@ -84,7 +84,7 @@ def summary(out):
         raise ValueError(f"No complete paper-mode triples in {out}")
     write_csv(out / "figure5.csv", figure)
     if table:
-        write_csv(out / "table6.csv", table)
+        write_csv(out / "table8.csv", table)
     print(f"Summarized {len(figure)//4}/15 budget settings, including {len(table)}/5 PK rows.")
 
 
@@ -97,7 +97,7 @@ def main():
     parser.add_argument("--bin-dir", type=Path, default=ROOT / "build")
     parser.add_argument("--graph-dir", type=Path, default=ROOT / "work/graphs")
     modes = parser.add_mutually_exclusive_group()
-    modes.add_argument("--summary", action="store_true", help="Figure 5 and Table 6 CSVs from complete triples")
+    modes.add_argument("--summary", action="store_true", help="Figure 5 and Table 8 CSVs from complete triples")
     modes.add_argument("--smoke", action="store_true", help="Reduced counts, excluded from summaries")
     modes.add_argument("--calibrate-only", action="store_true", help="Print pilot and budgets without running the methods")
     args = parser.parse_args()
