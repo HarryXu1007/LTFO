@@ -4,7 +4,7 @@ Reproduction code for *Approximation Gaps and Path Ownership for Large-Scale Inf
 
 ## Quick start
 
-Use a 64-bit machine, Python 3.9+ with the standard library (including `lzma`), and a C++17 compiler supporting `unsigned __int128`. The original experiments used GCC 13.4 on Linux and Clang 23.1 with LLVM-MinGW on Windows. Choose the compiler with `--cxx clang++` or `CXX`. On Windows, use `python` in place of `python3` if needed.
+We recommend a 64-bit Linux environment with GCC 13.4, Python 3.9 or later (including `lzma`), and a C++17 compiler supporting `unsigned __int128`. An alternative compiler can be specified using `--cxx` or the `CXX` environment variable.
 
 ~~~sh
 python3 data/prepare.py EEC
@@ -78,13 +78,13 @@ done
 python3 sweep/run.py --summary
 ~~~
 
-Only complete triples enter `work/sweep/figure5.csv`. Completed PK triples also produce `work/sweep/table6.csv`. The sweep uses ratios of median times. Individual PK cases can take hours. Start with one and check memory use before running concurrent jobs.
+Only complete triples enter `work/sweep/figure5.csv`. Completed PK triples also produce `work/sweep/table8.csv`. The sweep uses ratios of median times. Individual PK cases can take hours. Start with one and check memory use before running concurrent jobs.
 
 ## Measurement and reruns
 
 - Fixed-budget speedups are medians of paired baseline-to-method time ratios. On EEC and FB, the NGrd comparison uses linear sampling for FGrd and cumulative probabilities for LTFO. The driver checks that both NGrd implementations select identical blockers. Positive `kappa = 1 - EID(method)/EID(baseline)` means the method has lower EID.
 - Running time (`training_ms` in fixed runs, `running_ms` in the sweep) includes sampling, indexing as needed, selection and cleanup. Graph loading, pilot calibration, independent evaluation and file output are separate. `median_with_pilot` adds calibration to both times and omits group 1 of EEC, FB and EE to match the available original pilot timings. The shared-pool percentage divides summed selection time by summed running time, charging each selector the full common pool cost.
-- Each program uses one thread. The original main runs used Windows for EEC, FB and EE and Linux for the other networks. Some greedy jobs overlapped on PK. Hardware, system load, compilers and standard libraries can change measured times or random draws.
+- Each program uses one thread. For reproducibility, we recommend running all methods on the same machine under comparable system loads. Hardware, compilers, and standard libraries may affect running times and random draws.
 - Completed jobs are skipped. Use a fresh `--out-dir` for a new experiment and pass the same directory to its summary command. For a partial fixed run, inspect its folder before retrying. Keep smoke tests and paper runs separate.
 
 ## Algorithm references
