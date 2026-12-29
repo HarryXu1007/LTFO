@@ -1,6 +1,6 @@
 # Influence minimization under linear threshold diffusion
 
-Reproduction code for *Approximation Gaps and Path Ownership for Large-Scale Influence Minimization under Linear Threshold Diffusion*. The programs select blockers, evaluate expected influence decrease (EID) and aggregate the measurements behind the main experiments. All commands run from the repository root.
+Reproduction code for *Approximation Gaps and Efficient Algorithm for Large-Scale Influence Minimization under Linear Threshold Diffusion*. The programs select blockers, evaluate expected influence decrease (EID) and aggregate the measurements behind the main experiments. All commands run from the repository root.
 
 ## Quick start
 
